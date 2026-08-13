@@ -41,7 +41,7 @@ export default function Hero() {
       <motion.div style={{ y: imgY, scale: imgScale }} className="absolute inset-0">
         <img
           src="/images/hero.jpg"
-          alt="Chef dressant une assiette dans une cuisine d'exception"
+          alt="Chef plating a dish in an exceptional kitchen"
           className="h-full w-full object-cover object-center"
         />
       </motion.div>
@@ -126,8 +126,8 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: easeExpo, delay: 0.9 }}
           className="flex items-center gap-2 text-[13px] font-medium tracking-tightish text-white/75"
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-amber-300" />
-          Chef privé · à domicile
+          {/* <span className="h-1.5 w-1.5 rounded-full bg-amber-300" /> */}
+          Private Chef · At Home
         </motion.div>
 
         <motion.h1
@@ -136,8 +136,8 @@ export default function Hero() {
           animate="show"
           className="relative max-w-[16ch] text-[12vw] font-medium leading-[0.98] tracking-display text-white sm:text-6xl lg:text-7xl"
         >
-          {["Un grand chef,", "à votre table."].map((line, i) => (
-            <span key={i} className="block overflow-hidden pb-[0.05em]">
+          {["A great chef,", "at your table."].map((line, i) => (
+            <span key={i} className="block overflow-hidden pb-[0.1em]">
               <motion.span className="block" variants={lineUp}>
                 {line}
               </motion.span>
@@ -151,8 +151,8 @@ export default function Hero() {
           transition={{ duration: 0.9, ease: easeExpo, delay: 1 }}
           className="max-w-md text-base font-medium leading-relaxed tracking-tightish text-white/85 sm:text-lg"
         >
-          Menus sur-mesure, produits d'exception et service complet : le
-          restaurant vient à vous.
+          Custom menus, exceptional products and complete service: the
+          restaurant comes to you.
         </motion.p>
 
         <motion.div
@@ -161,7 +161,7 @@ export default function Hero() {
           transition={{ duration: 0.9, ease: easeExpo, delay: 1.15 }}
         >
           <PillButton variant="light" href="#contact">
-            Réserver votre chef
+            Book your chef
           </PillButton>
         </motion.div>
       </motion.div>

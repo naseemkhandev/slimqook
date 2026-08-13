@@ -22,20 +22,20 @@ type Card = {
 const CARDS: Card[] = [
   {
     img: "/images/omakase.jpg",
-    label: "Dîner privé",
-    title: ["Un repas d'exception,", "chez vous."],
+    label: "Private Dinner",
+    title: ["An exceptional meal,", "at your home."],
     depth: 40,
   },
   {
     img: "/images/service.jpg",
-    label: "Réception",
-    title: ["Recevoir", "sans contrainte."],
+    label: "Reception",
+    title: ["Entertaining", "without hassle."],
     depth: 64,
   },
   {
     img: "/images/chef-stove.jpg",
-    label: "Événement",
-    title: ["Sur-mesure,", "à la hauteur."],
+    label: "Event",
+    title: ["Custom-made,", "up to standard."],
     depth: 52,
   },
 ];
@@ -171,7 +171,7 @@ export default function Services() {
           viewport={inViewSoft}
           className="flex flex-wrap justify-center gap-x-[0.28em] text-center text-4xl font-normal tracking-display text-ink sm:text-5xl"
         >
-          {"Nos prestations.".split(" ").map((word, i) => (
+          {"Our services.".split(" ").map((word, i) => (
             <span key={i} className="block overflow-hidden pb-[0.08em]">
               <motion.span className="inline-block" variants={lineUp}>
                 {word}
@@ -186,8 +186,8 @@ export default function Services() {
           transition={{ duration: 0.8, delay: 0.1 }}
           className="mx-auto mt-4 max-w-xl text-center text-[17px] leading-relaxed tracking-tightish text-ink/55"
         >
-          Du tête-à-tête à la grande réception, votre chef compose et orchestre
-          chaque instant.
+          From intimate dinners to grand receptions, your chef composes and
+          orchestrates every moment.
         </motion.p>
 
         <motion.div
@@ -210,7 +210,7 @@ export default function Services() {
           className="mt-14 flex justify-center"
         >
           <PillButton variant="dark" href="#contact">
-            Demander un devis
+            Request a quote
           </PillButton>
         </motion.div>
       </div>

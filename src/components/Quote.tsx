@@ -10,7 +10,7 @@ import { inView, easeExpo } from "../lib/motion";
 import { useParallax } from "../lib/useParallax";
 
 const TEXT =
-  "On a eu l'impression de dîner dans un grand restaurant, sans quitter notre salon. Une soirée dont nos invités parlent encore.";
+  "We felt like we were dining at a great restaurant, without leaving our living room. An evening our guests are still talking about.";
 
 export default function Quote() {
   const words = TEXT.split(" ");
@@ -76,7 +76,7 @@ export default function Quote() {
             transition={{ duration: 0.7, ease: easeExpo, delay: 0.2 }}
             className="relative z-10 text-sm font-medium tracking-tightish text-navy"
           >
-            Camille &amp; Antoine — Dîner privé, Paris
+            Camille &amp; Antoine — Private Dinner, Paris
           </motion.p>
         </div>
 
@@ -91,7 +91,7 @@ export default function Quote() {
           <motion.img
             style={{ y: imgY, scale: 1.2 }}
             src="/images/omakase.jpg"
-            alt="L'expérience SlimQook"
+            alt="The SlimQook experience"
             className="absolute inset-0 h-full w-full object-cover object-center will-change-transform"
           />
         </motion.div>

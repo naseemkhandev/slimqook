@@ -5,20 +5,20 @@ import { useParallax } from "../lib/useParallax";
 
 const QA = [
   {
-    q: "Comment se déroule une prestation ?",
-    a: "Le chef arrive avec les produits, s'installe dans votre cuisine, prépare et assure le service tout au long du repas. Il repart en laissant la cuisine impeccable.",
+    q: "How does a service work?",
+    a: "The chef arrives with the products, sets up in your kitchen, prepares and ensures service throughout the meal. He leaves with the kitchen spotless.",
   },
   {
-    q: "Dans quelles zones intervenez-vous ?",
-    a: "Paris et toute l'Île-de-France. Pour les événements, nous nous déplaçons partout en France sur demande.",
+    q: "In which areas do you operate?",
+    a: "Paris and all of Île-de-France. For events, we travel anywhere in France upon request.",
   },
   {
-    q: "Gérez-vous les régimes et allergies ?",
-    a: "Oui, chaque menu est adapté à vos contraintes : allergies, intolérances, régimes ou préférences. Rien n'est laissé au hasard.",
+    q: "Do you manage diets and allergies?",
+    a: "Yes, each menu is adapted to your constraints: allergies, intolerances, diets or preferences. Nothing is left to chance.",
   },
   {
-    q: "Quel est le budget pour un dîner ?",
-    a: "Les menus démarrent autour de 90 € par personne, hors boissons, selon la formule et le nombre de convives.",
+    q: "What is the budget for a dinner?",
+    a: "Menus start around €90 per person, excluding drinks, depending on the formula and number of guests.",
   },
 ];
 
@@ -45,7 +45,7 @@ export default function Faq() {
               variants={blurUp}
               className="text-3xl font-normal uppercase tracking-tightish text-ink-2 sm:text-4xl"
             >
-              Foire aux questions
+              Frequently Asked Questions
             </motion.h2>
 
             <div className="mt-7 flex flex-col gap-3">
@@ -128,7 +128,7 @@ export default function Faq() {
             <motion.img
               style={{ y: wideY }}
               src="/images/service.jpg"
-              alt="Atelier culinaire"
+              alt="Culinary workshop"
               className="absolute inset-0 h-full w-full scale-[1.16] object-cover will-change-transform"
             />
           </motion.div>
@@ -146,7 +146,7 @@ export default function Faq() {
           <motion.img
             style={{ y: tallY }}
             src="/images/omakase.jpg"
-            alt="Dressage en cuisine"
+            alt="Plating in the kitchen"
             className="absolute inset-0 h-full w-full scale-[1.18] object-cover will-change-transform"
           />
         </motion.div>

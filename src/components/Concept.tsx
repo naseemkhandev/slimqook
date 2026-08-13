@@ -5,16 +5,16 @@ import { AnimatedHeading, PillButton } from "./ui";
 
 const COLS = [
   {
-    title: "Produits d'exception",
-    body: "Une sélection rigoureuse, du marché à l'assiette, au plus près des saisons.",
+    title: "Exceptional Products",
+    body: "Rigorous selection, from market to plate, close to the seasons.",
   },
   {
-    title: "Menu sur-mesure",
-    body: "Une carte composée pour vous, selon la saison, vos envies et vos contraintes.",
+    title: "Custom Menu",
+    body: "A menu composed for you, according to the season, your desires and your constraints.",
   },
   {
-    title: "Service complet",
-    body: "Courses, cuisine, service et vaisselle : vous n'avez à penser à rien.",
+    title: "Complete Service",
+    body: "Shopping, cooking, service and dishes: you don't have to think about anything.",
   },
 ];
 
@@ -51,7 +51,7 @@ export default function Concept() {
           <motion.img
             style={{ y: imgY, scale: imgScale }}
             src="/images/service.jpg"
-            alt="Service en salle"
+            alt="Dining room service"
             className="absolute inset-0 h-full w-full object-cover will-change-transform"
           />
           <div className="absolute inset-0 bg-black/30" />
@@ -78,7 +78,7 @@ export default function Concept() {
       <div className="relative z-10 mx-auto -mt-24 max-w-7xl px-6 pb-24 sm:px-10 sm:pb-32">
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <AnimatedHeading
-            lines={["Notre approche."]}
+            lines={["Our approach."]}
             className="text-4xl font-normal tracking-display text-ink sm:text-5xl"
           />
           <motion.div
@@ -88,7 +88,7 @@ export default function Concept() {
             transition={{ duration: 0.8, ease: easeExpo, delay: 0.1 }}
           >
             <PillButton variant="dark" href="#chef">
-              Rencontrer le chef
+              Meet the chef
             </PillButton>
           </motion.div>
         </div>

@@ -1,46 +1,46 @@
 # SlimQook
 
-Landing page premium pour **SlimQook** — maison culinaire. Design Apple-inspired (typographie serrée, photographie sombre, cartes arrondies), implémenté depuis Figma.
+Premium landing page for **SlimQook** — culinary house. Apple-inspired design (tight typography, dark photography, rounded cards), implemented from Figma.
 
 ## Stack
 
 - **Vite 8** + **React 19** + **TypeScript**
 - **Tailwind CSS v4** (`@tailwindcss/vite`)
 - **Framer Motion** (animations & parallax)
-- Police **Inter** (display) + **Poppins** (citation)
+- **Inter** font (display) + **Poppins** (quote)
 
-## Démarrer
+## Getting Started
 
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # build de production -> dist/
-npm run preview  # prévisualiser le build
+npm run build    # production build -> dist/
+npm run preview  # preview the build
 ```
 
 ## Structure
 
 ```
 src/
-  App.tsx              # composition des sections
-  index.css            # design tokens (@theme) + utilitaires
-  lib/motion.ts        # variants Framer Motion partagés (fadeUp, stagger, easing…)
+  App.tsx              # section composition
+  index.css            # design tokens (@theme) + utilities
+  lib/motion.ts        # shared Framer Motion variants (fadeUp, stagger, easing…)
   components/
     ui.tsx             # Reveal, AnimatedHeading, PillButton, ArrowUpRight
-    Navbar.tsx         # nav flottante glass, scroll-aware + menu mobile
-    Hero.tsx           # plein écran, parallax photo + halo lampe animé
-    Courses.tsx        # 3 cartes glass (hover zoom)
-    Concept.tsx        # mot géant "CONCEPT" en mix-blend + parallax
-    Gallery.tsx        # carrousel scroll-snap + flèches
-    SplitConcept.tsx   # texte / image avec reveal clip-path
-    Faq.tsx            # accordéon animé
-    Quote.tsx          # citation mot-à-mot + bande image parallax
-    Footer.tsx         # 4 colonnes + wordmark géant
-public/images/         # photographies optimisées (issues du Figma)
+    Navbar.tsx         # floating glass nav, scroll-aware + mobile menu
+    Hero.tsx           # full screen, parallax photo + animated lamp halo
+    Services.tsx       # 3 glass cards (hover zoom)
+    Concept.tsx        # giant "CONCEPT" word in mix-blend + parallax
+    Gallery.tsx        # scroll-snap carousel + arrows
+    SplitConcept.tsx   # text / image with reveal clip-path
+    Faq.tsx            # animated accordion
+    Quote.tsx          # word-by-word quote + parallax image band
+    Footer.tsx         # 4 columns + giant wordmark
+public/images/         # optimized photographs (from Figma)
 ```
 
 ## Notes
 
-- Animations respectueuses de `prefers-reduced-motion`.
-- Entièrement responsive (mobile → desktop).
-- Le contenu placeholder du Figma a été remplacé par une copie FR soignée, à la structure identique.
+- Animations respect `prefers-reduced-motion`.
+- Fully responsive (mobile → desktop).
+- The placeholder content from Figma has been replaced with polished English copy, with identical structure.

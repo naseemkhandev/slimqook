@@ -28,7 +28,7 @@ export default function WhatsAppFab() {
           href="https://wa.me/33188888888"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Contacter sur WhatsApp Business"
+          aria-label="Contact on WhatsApp Business"
           initial={{ y: 120, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 120, opacity: 0 }}

@@ -5,23 +5,23 @@ import { fadeScale, stagger, inView, easeExpo } from "../lib/motion";
 const ITEMS = [
   {
     img: "/images/chef-stove.jpg",
-    lead: "L'atelier.",
-    body: " Un espace pensé pour transmettre, expérimenter et révéler chaque talent.",
+    lead: "The workshop.",
+    body: " A space designed to transmit, experiment and reveal every talent.",
   },
   {
     img: "/images/omakase.jpg",
-    lead: "La table.",
-    body: " Des dégustations en petit comité, autour d'une cuisine vivante et généreuse.",
+    lead: "The table.",
+    body: " Tastings in small groups, around a lively and generous cuisine.",
   },
   {
     img: "/images/service.jpg",
-    lead: "Le marché.",
-    body: " Le meilleur des producteurs locaux, sélectionné chaque matin avec exigence.",
+    lead: "The market.",
+    body: " The best of local producers, selected every morning with demanding standards.",
   },
   {
     img: "/images/hero.jpg",
-    lead: "Le geste.",
-    body: " La technique au service de l'émotion, transmise avec passion et patience.",
+    lead: "The gesture.",
+    body: " Technique in the service of emotion, transmitted with passion and patience.",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function Gallery() {
             transition={{ duration: 0.9, ease: easeExpo }}
             className="bg-gradient-to-r from-ink to-azure bg-clip-text text-4xl font-medium tracking-display text-transparent sm:text-5xl"
           >
-            Moments en cuisine
+            Kitchen moments
           </motion.h2>
 
           {/* Arrow controls */}
@@ -181,7 +181,7 @@ function CarouselBtn({ dir, onClick }: { dir: 1 | -1; onClick: () => void }) {
       onClick={onClick}
       whileTap={{ scale: 0.9 }}
       whileHover={{ scale: 1.08 }}
-      aria-label={dir === 1 ? "Suivant" : "Précédent"}
+      aria-label={dir === 1 ? "Next" : "Previous"}
       className="flex h-10 w-10 items-center justify-center rounded-full bg-iron/60 text-ink transition-colors hover:bg-iron"
     >
       <svg

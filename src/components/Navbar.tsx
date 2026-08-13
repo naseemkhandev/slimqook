@@ -3,9 +3,9 @@ import { motion, AnimatePresence, useScroll, useMotionValueEvent } from "framer-
 import { easeExpo } from "../lib/motion";
 
 const LINKS = [
-  { label: "Prestations", href: "#prestations" },
-  { label: "Approche", href: "#concept" },
-  { label: "Le chef", href: "#chef" },
+  { label: "Services", href: "#prestations" },
+  { label: "Approach", href: "#concept" },
+  { label: "The Chef", href: "#chef" },
   { label: "FAQ", href: "#faq" },
 ];
 

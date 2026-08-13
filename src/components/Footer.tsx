@@ -5,10 +5,10 @@ const COLS = [
   {
     title: "Navigation",
     links: [
-      { label: "Accueil", href: "#top" },
-      { label: "Prestations", href: "#prestations" },
-      { label: "Approche", href: "#concept" },
-      { label: "Le chef", href: "#chef" },
+      { label: "Home", href: "#top" },
+      { label: "Services", href: "#prestations" },
+      { label: "Approach", href: "#concept" },
+      { label: "The Chef", href: "#chef" },
       { label: "FAQ", href: "#faq" },
     ],
   },
@@ -63,7 +63,7 @@ export default function Footer() {
           <motion.div variants={fadeUp}>
             <h3 className="text-xl font-medium tracking-tightish">Legal</h3>
             <p className="mt-5 max-w-[24ch] text-[15px] leading-relaxed text-white/55">
-              © 2026 SlimQook — Tous droits réservés.
+              © 2026 SlimQook — All rights reserved.
             </p>
           </motion.div>
         </motion.div>

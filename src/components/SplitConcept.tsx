@@ -9,7 +9,7 @@ import {
 import { useParallax } from "../lib/useParallax";
 import { PillButton } from "./ui";
 
-const HEADING_LINES = ["Une signature,", "une obsession", "du détail."];
+const HEADING_LINES = ["A signature,", "an obsession", "with detail."];
 
 export default function SplitConcept() {
   // Parallax for the inner image
@@ -33,7 +33,7 @@ export default function SplitConcept() {
             variants={blurUp}
             className="text-2xl font-medium leading-tight tracking-tightish text-ink/80"
           >
-            Le chef
+            The chef
           </motion.p>
 
           {/* Heading reveals line-by-line from a clipped baseline */}
@@ -54,14 +54,14 @@ export default function SplitConcept() {
             variants={blurUp}
             className="mt-6 max-w-md text-[17px] leading-relaxed tracking-tightish text-ink/60"
           >
-            Formé dans de belles maisons, votre chef met la même exigence dans
-            chaque assiette — au service de vos moments les plus précieux, et de
-            la table que vous rêvez d'offrir.
+            Trained in prestigious establishments, your chef brings the same
+            rigor to every plate — in service of your most precious moments, and
+            the table you dream of offering.
           </motion.p>
 
           <motion.div variants={blurUp} className="mt-7">
             <PillButton variant="dark" href="#contact">
-              Réserver une date
+              Book a date
             </PillButton>
           </motion.div>
         </motion.div>
@@ -78,7 +78,7 @@ export default function SplitConcept() {
           <motion.img
             style={{ y: imgY }}
             src="/images/chef-stove.jpg"
-            alt="Chef en pleine préparation"
+            alt="Chef in full preparation"
             className="absolute inset-0 h-full w-full scale-[1.18] object-cover will-change-transform"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent" />
@@ -92,7 +92,7 @@ export default function SplitConcept() {
             transition={{ duration: 0.9, ease: easeExpo, delay: 0.5 }}
             className="pointer-events-none absolute bottom-6 left-6 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm font-medium tracking-tightish text-white backdrop-blur-md"
           >
-            Le chef · en cuisine
+            The chef · in the kitchen
           </motion.div>
         </motion.div>
       </div>

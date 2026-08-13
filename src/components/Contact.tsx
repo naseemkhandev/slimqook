@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { fadeUp, stagger, inView, easeExpo } from "../lib/motion";
 import { AnimatedHeading, ArrowUpRight } from "./ui";
 
-const OCCASIONS = ["Dîner privé", "Réception", "Événement", "Autre"];
+const OCCASIONS = ["Private Dinner", "Reception", "Event", "Other"];
 
 export default function Contact() {
   const [sent, setSent] = useState(false);
@@ -22,10 +22,10 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
             className="text-sm font-medium uppercase tracking-[0.04em] text-ink/45"
           >
-            Réservation
+            Booking
           </motion.span>
           <AnimatedHeading
-            lines={["Réservez", "votre chef."]}
+            lines={["Book", "your chef."]}
             className="mt-3 text-5xl font-normal leading-[1.02] tracking-display text-ink sm:text-6xl"
           />
           <motion.p
@@ -35,8 +35,8 @@ export default function Contact() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="mt-6 max-w-md text-[17px] leading-relaxed tracking-tightish text-ink/60"
           >
-            Parlez-nous de votre projet. Nous revenons vers vous sous 24 h avec
-            une proposition de menu et un devis sur-mesure.
+            Tell us about your project. We will get back to you within 24 hours with
+            a custom menu proposal and quote.
           </motion.p>
 
           <motion.ul
@@ -97,10 +97,10 @@ export default function Contact() {
                   </svg>
                 </motion.div>
                 <h3 className="mt-5 text-2xl font-medium tracking-display text-ink">
-                  Demande envoyée
+                  Request sent
                 </h3>
                 <p className="mt-2 max-w-xs text-[15px] leading-relaxed text-ink/55">
-                  Merci ! Le chef vous recontacte sous 24 h pour affiner votre
+                  Thank you! The chef will contact you within 24 hours to refine your
                   menu.
                 </p>
               </motion.div>
@@ -113,12 +113,12 @@ export default function Contact() {
                 }}
                 className="flex flex-col gap-5"
               >
-                <Field label="Nom complet" htmlFor="name">
+                <Field label="Full name" htmlFor="name">
                   <input
                     id="name"
                     name="name"
                     required
-                    placeholder="Votre nom"
+                    placeholder="Your name"
                     className={inputCls}
                   />
                 </Field>
@@ -130,11 +130,11 @@ export default function Contact() {
                       name="email"
                       type="email"
                       required
-                      placeholder="vous@email.com"
+                      placeholder="you@email.com"
                       className={inputCls}
                     />
                   </Field>
-                  <Field label="Date souhaitée" htmlFor="date">
+                  <Field label="Desired date" htmlFor="date">
                     <input id="date" name="date" type="date" className={inputCls} />
                   </Field>
                 </div>
@@ -163,12 +163,12 @@ export default function Contact() {
                   </div>
                 </div>
 
-                <Field label="Votre projet" htmlFor="msg">
+                <Field label="Your project" htmlFor="msg">
                   <textarea
                     id="msg"
                     name="msg"
                     rows={3}
-                    placeholder="Nombre de convives, envies, lieu…"
+                    placeholder="Number of guests, preferences, location…"
                     className={`${inputCls} resize-none`}
                   />
                 </Field>
@@ -179,7 +179,7 @@ export default function Contact() {
                   whileTap={{ scale: 0.97 }}
                   className="mt-1 inline-flex items-center justify-center gap-2 rounded-full bg-ink px-7 py-3.5 text-[15px] font-medium tracking-tightish text-white transition-colors hover:bg-black"
                 >
-                  Envoyer la demande
+                  Send request
                   <ArrowUpRight className="h-3 w-3" />
                 </motion.button>
               </motion.form>
