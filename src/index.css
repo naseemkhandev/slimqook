@@ -63,6 +63,11 @@ body {
   overflow-x: hidden;
 }
 
+input, input:focus-visible, textarea, textarea:focus-visible{
+  outline: none;
+  border-radius: 0 !important;
+}
+
 ::selection {
   background: var(--color-ink);
   color: #fff;
@@ -122,3 +127,4 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
