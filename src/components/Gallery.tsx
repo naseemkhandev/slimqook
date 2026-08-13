@@ -134,8 +134,8 @@ function GalleryCard({
     offset: ["start end", "end start"],
   });
 
-  const imgXraw = useTransform(scrollXProgress, [0, 1], ["-9%", "9%"]);
-  const imgX = useSpring(imgXraw, { stiffness: 90, damping: 28, mass: 0.4 });
+  // const imgXraw = useTransform(scrollXProgress, [0, 1], ["-9%", "9%"]);
+  // const imgX = useSpring(imgXraw, { stiffness: 90, damping: 28, mass: 0.4 });
 
   const scaleRaw = useTransform(scrollXProgress, [0, 0.5, 1], [0.94, 1, 0.94]);
   const opacityRaw = useTransform(scrollXProgress, [0, 0.5, 1], [0.6, 1, 0.6]);
