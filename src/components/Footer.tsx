@@ -16,7 +16,7 @@ const COLS = [
     title: "Contact",
     links: [
       { label: "hello@slimqook.com", href: "mailto:hello@slimqook.com" },
-      { label: "+33 1 88 88 88 88", href: "tel:+33188888888" },
+      { label: "+1234567890", href: "tel:+1234567890" },
       { label: "WhatsApp Business", href: "#" },
     ],
   },

@@ -158,13 +158,13 @@ function GalleryCard({
         className="relative h-[348px] overflow-hidden rounded-xl bg-mist will-change-transform"
       >
         <motion.img
-          style={{ x: imgX }}
+          // style={{ x: imgX }}
           whileHover={{ scale: 1.06 }}
           transition={{ duration: 0.9, ease: easeExpo }}
           src={item.img}
           alt={item.lead}
           draggable={false}
-          className="pointer-events-none absolute inset-y-0 -left-[9%] h-full w-[118%] object-cover will-change-transform"
+          className="pointer-events-none h-full w-full object-cover will-change-transform"
         />
       </motion.div>
       <p className="mt-4 text-[19px] font-semibold leading-snug tracking-tightish">
