@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slimqook.naseemkhan.dev/sitemap.xml
