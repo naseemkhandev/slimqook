@@ -1,6 +1,8 @@
 # SlimQook
 
-Premium landing page for **SlimQook** — culinary house. Apple-inspired design (tight typography, dark photography, rounded cards), implemented from Figma.
+[Live site](https://slimqook.naseemkhan.dev) · [Case study](https://naseemkhan.dev/projects/slimqook)
+
+SlimQook is a private chef landing page with a scroll-linked gallery, service comparisons and a demo quote form. The form runs in the browser and sends no email.
 
 ## Stack
 
@@ -11,8 +13,10 @@ Premium landing page for **SlimQook** — culinary house. Apple-inspired design 
 
 ## Getting Started
 
+Use Node.js 22.12 or newer. No API keys are required.
+
 ```bash
-npm install
+npm ci
 npm run dev      # http://localhost:5173
 npm run build    # production build -> dist/
 npm run preview  # preview the build
@@ -44,3 +48,8 @@ public/images/         # optimized photographs (from Figma)
 - Animations respect `prefers-reduced-motion`.
 - Fully responsive (mobile → desktop).
 - The placeholder content from Figma has been replaced with polished English copy, with identical structure.
+
+## License
+
+Naseem Khan’s original code is available under the [MIT License](LICENSE).
+The Figma design, photographs in `public/images`, branding and third-party fonts are outside this grant. Use your own assets or obtain permission before reusing them.
